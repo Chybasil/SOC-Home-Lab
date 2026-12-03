@@ -15,20 +15,20 @@ Get Virtualbox from <a href="https://www.virtualbox.org/wiki/Downloads">Virtualb
 
 ### pfSense:
 - For network segmentation, traffic control, logging, and DNS services (isolated encironment)
-- Get pfSense from <a href="https://www.pfsense.org/downloads/"></a>
+- Get pfSense from <a href="https://www.pfsense.org/downloads/">pfSense Website</a>
 
 ### Kali:
 - Attack machine lunching real attacks
-- Get Kali from <a href="https://www.kali.org/get-kali/#kali-installer-images"></a>
+- Get Kali from <a href="https://www.kali.org/get-kali/#kali-installer-images">Kali Website</a>
 
 ### Windows Server:
 - The target machine generating security logs
-- Get Windows Server from <a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022"></a>
+- Get Windows Server from <a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022">Microsoft Website</a>
 
 ### Ubuntu server:
 - Running Web Servers, Databases, Docker, Python scripts, and System Automation Scripts
 - Running Wazuh SIEM: Collecting and analyzing security data from endpoints, (Windows server agent, etc.). The Wazuh dashboard can be accessed from any network device
-- Get Ubuntu from <a href="https://ubuntu.com"></a>
+- Get Ubuntu from <a href="https://ubuntu.com">Ubuntu Website</a>
 
 ### Screenshot of Wazuh running in Ubuntu Server VM and accessed from Kali VM
 
