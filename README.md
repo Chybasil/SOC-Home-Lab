@@ -6,7 +6,7 @@ This repository showcases the hand-on labs demonstrating network configuration t
 
 ## Architecture
 
-Get Virtualbox from - https://www.virtualbox.org/wiki/Downloads
+Get Virtualbox from <a href="https://www.virtualbox.org/wiki/Downloads">Virtualbox website</a>
 
 <img width="957" height="505" alt="image" src="https://github.com/user-attachments/assets/cc74a42a-b8f8-4be6-9067-baac0fcd713d" />
 
@@ -15,20 +15,20 @@ Get Virtualbox from - https://www.virtualbox.org/wiki/Downloads
 
 ### pfSense:
 - For network segmentation, traffic control, logging, and DNS services (isolated encironment)
-- Get pfSense from - https://www.pfsense.org/downloads/
+- Get pfSense from <a href="https://www.pfsense.org/downloads/"></a>
 
 ### Kali:
 - Attack machine lunching real attacks
-- Get Kali from - https://www.kali.org/get-kali/#kali-installer-images
+- Get Kali from <a href="https://www.kali.org/get-kali/#kali-installer-images"></a>
 
 ### Windows Server:
 - The target machine generating security logs
-- Get Windows Server from https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022
+- Get Windows Server from <a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022"></a>
 
 ### Ubuntu server:
 - Running Web Servers, Databases, Docker, Python scripts, and System Automation Scripts
 - Running Wazuh SIEM: Collecting and analyzing security data from endpoints, (Windows server agent, etc.). The Wazuh dashboard can be accessed from any network device
-- Get Ubuntu from https://ubuntu.com
+- Get Ubuntu from <a href="https://ubuntu.com"></a>
 
 ### Screenshot of Wazuh running in Ubuntu Server VM and accessed from Kali VM
 
