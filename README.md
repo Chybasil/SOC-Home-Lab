@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository showcases the hand-on labs demonstrating network configuration troubleshooting and analysing logs from Wazuh dashboard to different endpoints and mapping them to <a href="https://github.com/mitre-attack/attack-website">MITRE Att&ck Framework</a>
+This repository showcases the hand-on labs demonstrating network configuration troubleshooting and analysing logs from <a href="https://github.com/wazuh/wazuh">Wazuh</a> dashboard to different endpoints and mapping them to <a href="https://github.com/mitre-attack/attack-website">MITRE Att&ck Framework</a>
 
 ## Architecture
 
