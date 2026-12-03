@@ -7,6 +7,7 @@ This repository showcases the hand-on labs demonstrating network configuration t
 ## Architecture
 
 Get Virtualbox from - https://www.virtualbox.org/wiki/Downloads
+
 <img width="957" height="505" alt="image" src="https://github.com/user-attachments/assets/cc74a42a-b8f8-4be6-9067-baac0fcd713d" />
 
 
