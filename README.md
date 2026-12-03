@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository showcases the hand-on labs i ahve done
+This repository showcases the hand-on labs demonstrating network configuration troubleshooting and analysing logs from Wazuh dashboard to different endpoints and mapping them to MITRE Att&ck Framework
 
 ## Architecture
 
