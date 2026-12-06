@@ -1,7 +1,5 @@
 # Remote access and Control With SSH
 
-
-
 ## For Kali or Ubuntu Setup
 
 ### Install Open-Server if not installed
