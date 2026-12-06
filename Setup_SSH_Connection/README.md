@@ -17,7 +17,7 @@ Sudo systemctl enable --now ufw
 ### Set rules
 '''
 Sudo ufw allow 2222/tcp # As for our ssh setup
-
+'''
 ### Enable firewall rules
 '''
 Sudo ufw enable
@@ -159,5 +159,6 @@ New-NetFirewallRule -Name "OpenSSH-22" -DisplayName "OpenSSH Port 22" -Direction
 '''
 
 - Test Running Port
-
+'''
 nc -zv WINDOWS_SERVER_IP 22
+'''
