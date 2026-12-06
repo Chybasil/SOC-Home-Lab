@@ -16,8 +16,10 @@ Sudo systemctl enable --now ufw
 ```
 ### Set rules
 ```
-Sudo ufw allow 2222/tcp # As for our ssh setup
+Sudo ufw allow 2222/tcp
 ```
+- You can assign any port of your choice. Here i used port 2222
+
 ### Enable firewall rules
 ```
 Sudo ufw enable
