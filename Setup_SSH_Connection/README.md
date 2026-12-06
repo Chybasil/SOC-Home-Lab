@@ -57,7 +57,7 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server
 ```
 Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH.Server*'
 ```
-### If it is not installed, run:
+### If it is not installed, run
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 ```
@@ -65,11 +65,11 @@ Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 ```
 Start-Service sshd
 ```
-### Configure it to start automatically:
+### Configure it to start automatically
 ```
 Set-Service -Name sshd -StartupType Automatic
 ```
-### Check its status:
+### Check its status
 ```
 Get-Service sshd
 ```
@@ -77,63 +77,63 @@ Get-Service sshd
 ```
 New-NetFirewallRule -Name sshd -DisplayName "OpenSSH Server" -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22
 ```
-### NB: Here you can choose any random port that is not unversily used for security purposes.
+### NB: Here you can choose any random port that is not unversily used for security purposes
 
-### NB: For a normal Windows user, the authorized keys file is:
+### NB: For a normal Windows user, the authorized keys file is
 ```
 C:\Users\USERNAME\.ssh\authorized_keys
 ```
-### If you are using an Administrator account, Windows OpenSSH normally uses:
+### If you are using an Administrator account, Windows OpenSSH normally uses
 ```
 C:\ProgramData\ssh\administrators_authorized_keys
 ```
 
 # Directory Creation
 
-### Step 1. Create the SSH directory. For an Administrator account, run:
+### Step 1. Create the SSH directory. For an Administrator account, run
 ```
 New-Item -ItemType Directory -Force C:\ProgramData\ssh
 ```
 
-### Step 2. Add Kali’s public key if you did not use the command in Linux SSH set above. Open the authorized keys file:
+### Step 2. Add Kali’s public key if you did not use the command in Linux SSH set above. Open the authorized keys file
 ```
 notepad C:\ProgramData\ssh\administrators_authorized_keys
 ```
 
-- Paste the public key copied from Kali.
-- Save the file.
+- Paste the public key copied from Kali
+- Save the file
 
 ### Step 3. Configure file permissions
-- Windows requires restrictive permissions on the administrators’ authorized keys file.
-- Run PowerShell as Administrator:
+- Windows requires restrictive permissions on the administrators’ authorized keys file
+- Run PowerShell as Administrator
 ```
 icacls "C:\ProgramData\ssh\administrators_authorized_keys" /inheritance:r
 ```
-- Then this:
+- Then this
 ```
 icacls "C:\ProgramData\ssh\administrators_authorized_keys" /grant "SYSTEM:F"
 ```
-- And this:
+- And this
 ```
 icacls "C:\ProgramData\ssh\administrators_authorized_keys" /grant "Administrators:F"
 ```
-- These permissions restrict access to SYSTEM and Administrators.
+- These permissions restrict access to SYSTEM and Administrators
 
 ### Step 4. Restart SSH
 - Restart-Service sshd
-- You can as well copy ssh key direct from remote computer with this command;
+- You can as well copy ssh key direct from remote computer with this command
 ```
 ssh-copy-id -i ~/.ssh/id_ed25519.pub -p 22 username@Ip
 ```
 
-# Bonus:
+# Bonus
 ### Transfering files
 - Transfer files from Kali to Windows Server
 ```
 scp report.txt windows_username@192.168.56.20:C:/Users/windows_username/Documents/
 ```
 
-- You can also transfer an entire directory:
+- You can also transfer an entire directory
 ```
 scp -r myfolder windows_username@192.168.56.20:C:/Users/windows_username/Documents/
 ```
@@ -153,7 +153,7 @@ notepad C:\ProgramData\ssh\sshd_config
 ```
 Get-NetFirewallRule -Name sshd
 ```
-- If you are using port 22, create a firewall rule restricted to your VirtualBox network:
+- If you are using port 22, create a firewall rule restricted to your VirtualBox network
 ```
 New-NetFirewallRule -Name "OpenSSH-22" -DisplayName "OpenSSH Port 22" -Direction Inbound -Protocol TCP -LocalPort 22 -RemoteAddress 192.168.56.0/24 -Action Allow
 ```
